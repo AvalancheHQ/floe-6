@@ -11,6 +11,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a>
     <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python 3.10+"></a>
     <a href="https://github.com/Obsidian-Owl/floe/releases"><img src="https://img.shields.io/badge/version-0.1.0--pre--alpha-orange.svg" alt="Version"></a>
+    <a href="https://codspeed.io/AvalancheHQ/floe-6?utm_source=badge" rel="nofollow"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcodspeed.io%2Fbadge.json" alt="CodSpeed"></a>
   </p>
 
   <p>
@@ -235,7 +236,7 @@ Compilation FAILED - fix violations before deployment
 **Same pipeline config works everywhere:**
 
 | Environment | Platform Config | Pipeline Config |
-|-------------|-----------------|-----------------|
+|-------------|-----------------|--------------------|
 | **Dev** | DuckDB (local cluster) | `floe.yaml` (no changes) |
 | **Staging** | DuckDB (shared cluster) | `floe.yaml` (no changes) |
 | **Prod** | DuckDB (production cluster) | `floe.yaml` (no changes) |
